@@ -57,10 +57,9 @@
     <Content Include="SmartHome\static\fonts\glyphicons-halflings-regular.woff" />
     <Content Include="SmartHome\static\scripts\bootstrap.js" />
     <Content Include="SmartHome\static\scripts\bootstrap.min.js" />
-    <Content Include="SmartHome\static\scripts\jquery-1.10.2.intellisense.js" />
-    <Content Include="SmartHome\static\scripts\jquery-1.10.2.js" />
-    <Content Include="SmartHome\static\scripts\jquery-1.10.2.min.js" />
-    <Content Include="SmartHome\static\scripts\jquery-1.10.2.min.map" />
+    <Content Include="SmartHome\static\scripts\jquery-3.7.1.js" />
+    <Content Include="SmartHome\static\scripts\jquery-3.7.1.min.js" />
+    <Content Include="SmartHome\static\scripts\jquery-3.7.1.min.map" />
     <Content Include="SmartHome\static\scripts\jquery.validate-vsdoc.js" />
     <Content Include="SmartHome\static\scripts\jquery.validate.js" />
     <Content Include="SmartHome\static\scripts\jquery.validate.min.js" />
