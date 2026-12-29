@@ -2,7 +2,6 @@
 # -*- Coding: utf-8 -*-
 
 from SmartHome.remoteIR import openCodes,play
-from flask_api import status
 
 codes = openCodes()
 colors = ['white', 'red', 'blue', 'orange', 'gray']
@@ -48,9 +47,9 @@ def callAPI(target:str, switch_str:str, color_str:str=None):
     elif target.upper() == 'air'.upper():
         AirConditioner(switch)
     else:
-        return "target  ot exist", status.HTTP_204_NO_CONTENT
+        return "target  ot exist", 204
 
-    return "OK", status.HTTP_200_OK
+    return "OK", 200
 
 if __name__ == '__main__':
     json = openCodes()

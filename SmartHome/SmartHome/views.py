@@ -2,14 +2,13 @@
 # -*- Coding: utf-8 -*-
 
 from flask import Flask,request,abort,jsonify ,render_template
-from flask_api import status
 from SmartHome import app
 from SmartHome.api import callAPI
 
 @app.route('/')
 def home():
     #特に何もしない
-    return "Hello!", status.HTTP_200_OK
+    return "Hello!", 200
 
 @app.route('/iot',methods=["POST"])
 def endpoint():
@@ -20,7 +19,7 @@ def endpoint():
         color = dic['color'] if 'color' in dic else ''
         return callAPI(target, switch, color)
     except:
-        return "ERROR", status.HTTP_500_INTERNAL_SERVER_ERROR
+        return "ERROR", 500
 
 if __name__ == '__main__':
     pass
